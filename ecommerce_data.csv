@@ -1,0 +1,11 @@
+Order_ID,Customer_Age,Gender,City,Product_Category,Unit_Price,Quantity,Discount_Percent,Payment_Mode,Order_Rating,Delivery_Days,Total_Amount
+200001,25,Male,Mumbai,Electronics,1500,2,10,UPI,4,3,2700
+200002,34,Female,Delhi,Clothing,1200,1,5,Credit Card,5,5,1140
+200003,29,Male,Bangalore,Home,3000,3,20,Debit Card,3,7,7200
+200004,41,Female,Chennai,Beauty,800,2,0,Net Banking,4,4,1600
+200005,37,Male,Hyderabad,Sports,2500,1,15,Cash on Delivery,2,6,2125
+200006,22,Female,Pune,Grocery,400,5,10,UPI,5,2,1800
+200007,55,Male,Kolkata,Electronics,4500,1,25,Credit Card,3,8,3375
+200008,31,Female,Mumbai,Home,2800,2,5,Debit Card,4,3,5320
+200009,27,Male,Delhi,Clothing,900,3,0,UPI,5,4,2700
+200010,48,Female,Bangalore,Beauty,1100,2,20,Net Banking,2,6,1760
